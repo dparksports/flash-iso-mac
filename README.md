@@ -75,6 +75,8 @@ Disk # (e.g. 2): 2
 
 These tools use `sudo dd` to write raw data directly to a disk. **All existing data on the target drive will be permanently erased.**
 
-## License
+---
 
-This project is open source under the [Apache License 2.0](LICENSE).
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
